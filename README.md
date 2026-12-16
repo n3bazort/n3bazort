@@ -75,11 +75,3 @@ Construyo cosas que juntan **software, hardware e IA**: desde un minibar que te 
 ![Lenguajes más usados](https://github-readme-stats.vercel.app/api/top-langs/?username=n3bazort&layout=compact&theme=radical)
 
 </div>
-
----
-
-<div align="center">
-
-*¿Tienes un ciber, un evento o una idea con hardware e IA? Escríbeme por [Instagram](https://instagram.com/n2_bazort).*
-
-</div>
